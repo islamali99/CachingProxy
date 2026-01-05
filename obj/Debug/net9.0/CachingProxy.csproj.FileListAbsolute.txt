@@ -1,0 +1,14 @@
+/Users/mac/allBackendProjects/CachingProxy/bin/Debug/net9.0/CachingProxy
+/Users/mac/allBackendProjects/CachingProxy/bin/Debug/net9.0/CachingProxy.deps.json
+/Users/mac/allBackendProjects/CachingProxy/bin/Debug/net9.0/CachingProxy.runtimeconfig.json
+/Users/mac/allBackendProjects/CachingProxy/bin/Debug/net9.0/CachingProxy.dll
+/Users/mac/allBackendProjects/CachingProxy/bin/Debug/net9.0/CachingProxy.pdb
+/Users/mac/allBackendProjects/CachingProxy/obj/Debug/net9.0/CachingProxy.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mac/allBackendProjects/CachingProxy/obj/Debug/net9.0/CachingProxy.AssemblyInfoInputs.cache
+/Users/mac/allBackendProjects/CachingProxy/obj/Debug/net9.0/CachingProxy.AssemblyInfo.cs
+/Users/mac/allBackendProjects/CachingProxy/obj/Debug/net9.0/CachingProxy.csproj.CoreCompileInputs.cache
+/Users/mac/allBackendProjects/CachingProxy/obj/Debug/net9.0/CachingProxy.dll
+/Users/mac/allBackendProjects/CachingProxy/obj/Debug/net9.0/refint/CachingProxy.dll
+/Users/mac/allBackendProjects/CachingProxy/obj/Debug/net9.0/CachingProxy.pdb
+/Users/mac/allBackendProjects/CachingProxy/obj/Debug/net9.0/CachingProxy.genruntimeconfig.cache
+/Users/mac/allBackendProjects/CachingProxy/obj/Debug/net9.0/ref/CachingProxy.dll
